@@ -1,0 +1,6 @@
+playwright
+httpx[http2]
+pandas
+pyarrow
+tqdm
+python-dotenv
